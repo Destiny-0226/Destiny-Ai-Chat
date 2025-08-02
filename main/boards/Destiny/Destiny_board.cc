@@ -248,4 +248,6 @@ public:
     }
 };
 
+// test
+
 DECLARE_BOARD(Destiny);
